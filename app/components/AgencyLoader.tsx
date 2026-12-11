@@ -561,7 +561,7 @@ export function AgencyLoader({
             marginBottom: '0.4rem'
           }}
         >
-          // CYBERCARD SYSTEM BOOT //
+          {'// CYBERCARD SYSTEM BOOT //'}
         </div>
         <div
           style={{
